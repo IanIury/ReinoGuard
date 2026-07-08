@@ -1,0 +1,3 @@
+package org.ian.reinoguard.Region.ComponentContainer
+
+interface RegionComponent

@@ -1,0 +1,8 @@
+name: reinoguard
+version: '${version}'
+
+main: org.ian.reinoguard.ReinoPlugin
+bootstrapper: org.ian.reinoguard.ReinoguardBootstrap
+loader: org.ian.reinoguard.ReinoguardLoader
+api-version: '26.2'
+load: POSTWORLD
